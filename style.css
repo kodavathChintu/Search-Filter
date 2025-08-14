@@ -1,0 +1,44 @@
+*{
+  margin: 0rem;
+  box-sizing: border-box;
+}
+body{
+  font-family: Arial, sans-serif;
+  background-color: whitesmoke;
+  margin: 0;
+  padding: 20px;
+}
+.container{
+  max-width: 500px;
+  margin: auto;
+  background-color: #f8df86;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px rgb(57, 60, 51);
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#search{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+
+}
+#listitem{
+  padding: 0px;
+  list-style: none;
+}
+#listitem li{
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  transition:  0.2s;
+}
+
+#listitem li:hover{
+  background-color: #f0f0f0;
+}
